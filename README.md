@@ -19,6 +19,8 @@ Full Stack Developer (PHP) | Scalable Web Applications | Django (In Progress)
 - CSS  
 - JavaScript  
 - Python (Django)
+- N8N
+
 
 ---
 
